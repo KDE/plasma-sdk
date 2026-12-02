@@ -41,7 +41,7 @@ msgstr "浏览并编辑您的 Plasma 主题"
 #: src/main.cpp:40
 #, kde-format
 msgid "The theme to open"
-msgstr "要打开的主题"
+msgstr "打开主题"
 
 #: src/qml/ColorEditorDialog.qml:42
 #, kde-format
@@ -71,7 +71,7 @@ msgstr "已访问链接"
 #: src/qml/ColorEditorDialog.qml:137
 #, kde-format
 msgid "Complementary colors area:"
-msgstr "补色区："
+msgstr "互补色区域："
 
 #: src/qml/ColorEditorDialog.qml:152
 #, kde-format
