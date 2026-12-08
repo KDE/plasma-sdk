@@ -34,6 +34,7 @@
         "Description[tr]": "Simge Gezgini’nin simge seçicisini çağırır",
         "Description[ug]": "سىنبەلگە كۆرگۈچ سىنبەلگە تاللىغۇچنى چاقىرىدۇ",
         "Description[uk]": "Запускає засіб вибору піктограми «Навігатор піктограмами»",
+        "Description[uz]": "Nişonçalar tadqiqotçisi nişonça tanlagiçini çaqiradi",
         "Description[zh_CN]": "调用图标浏览器的图标选择器",
         "Description[zh_TW]": "呼叫圖示挑選器",
         "Name": "Icon Picker",
@@ -81,6 +82,7 @@
         "Name[tr]": "Simge Seçicisi",
         "Name[ug]": "سىنبەلگە تاللىغۇچ",
         "Name[uk]": "Вибір піктограми",
+        "Name[uz]": "Nişonça tanlagiç",
         "Name[zh_CN]": "图标选择器",
         "Name[zh_TW]": "圖示挑選器"
     }
