@@ -51,6 +51,7 @@
   <name xml:lang="tr">Plasmoid Görüntüleyicisi</name>
   <name xml:lang="ug">Plasmoid كۆرگۈچ</name>
   <name xml:lang="uk">Перегляд плазмоїдів</name>
+  <name xml:lang="uz">Plazmoid köruvçi</name>
   <name xml:lang="zh-CN">Plasma 小程序查看器</name>
   <name xml:lang="zh-TW">Plasmoid 檢視器</name>
   <summary>Testing tool for Plasma applets</summary>
@@ -98,6 +99,7 @@
   <summary xml:lang="tg">Абзорҳои санҷишӣ барои зербарномаҳои Плазма</summary>
   <summary xml:lang="tr">Plasma uygulamacıkları için sınama aracı</summary>
   <summary xml:lang="uk">Засіб тестування аплетів Плазми</summary>
+  <summary xml:lang="uz">Plasma appletlarini sinovdan ötkaziş vositasi</summary>
   <summary xml:lang="zh-CN">Plasma 小程序测试工具</summary>
   <summary xml:lang="zh-TW">用來測試 Plasma 元件的測試工具</summary>
   <description>
@@ -145,6 +147,7 @@
     <p xml:lang="tg">Намоишгари Плазмойд абзори графикие мебошад, ки ба барномарезон барои гузаронидани санҷишҳо бо зербарномаҳои Плазма имкон медиҳад.</p>
     <p xml:lang="tr">Plasmoid Görüntüleyicisi, geliştiricilerin Plasma uygulamacıklarını sınamalarına izin veren bir grafik arabirimli araçtır.</p>
     <p xml:lang="uk">Перегляд плазмоїдів — програма з графічним інтерфейсом, за допомогою якої розробники можуть тестувати аплети Плазми.</p>
+    <p xml:lang="uz">Plasmoid Viewer — bu dasturçilarga Plasma appletlarini qulay sinovdan ötkaziş imkonini beruvçi grafik vosita.</p>
     <p xml:lang="zh-CN">Plasma 小程序查看器是给开发者测试 Plasma 小部件的图形工具。</p>
     <p xml:lang="zh-TW">Plasmoid 檢視器是個允許開發者測試 Plasma 元件的圖形化工具。</p>
   </description>
