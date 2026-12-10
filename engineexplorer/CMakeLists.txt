@@ -16,7 +16,6 @@ target_link_libraries(plasmaengineexplorer
     KF6::Completion
     Plasma::Plasma5Support
     KF6::I18n
-    KF6::ConfigCore
     KF6::ConfigGui
     KF6::WidgetsAddons
 )

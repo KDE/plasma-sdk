@@ -10,6 +10,5 @@ kcoreaddons_add_plugin(
 
 target_link_libraries(iconexplorerplugin
     KF6::TextEditor
-    KF6::IconThemes
     KF6::I18n
 )

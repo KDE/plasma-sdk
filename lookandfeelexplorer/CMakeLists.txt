@@ -19,15 +19,11 @@ ecm_add_qml_module(lookandfeelexplorer
 
 target_link_libraries(lookandfeelexplorer PRIVATE
     Qt::Gui
-    Qt::Quick
     Qt::Widgets
     Qt::DBus
-    KF6::Archive
     KF6::I18n
     KF6::I18nQml
     KF6::Package
-    KF6::KIOCore
-    KF6::KIOWidgets
     Plasma::Plasma
     Plasma::PlasmaQuick
 )

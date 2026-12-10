@@ -10,7 +10,6 @@ add_executable(iconexplorer ${iconexplorer_SRCS})
 target_compile_definitions(iconexplorer PRIVATE -DPROJECT_VERSION="${PROJECT_VERSION}")
 
 target_link_libraries(iconexplorer PRIVATE
-    Qt::Quick
     Qt::Gui
     Qt::Widgets # for QDirModel
     Plasma::Plasma
@@ -20,7 +19,6 @@ target_link_libraries(iconexplorer PRIVATE
     KF6::IconThemes
     KF6::I18nQml
     KF6::Crash
-    Qt::DBus
 )
 
 ecm_add_qml_module(iconexplorer URI org.kde.iconexplorer)
