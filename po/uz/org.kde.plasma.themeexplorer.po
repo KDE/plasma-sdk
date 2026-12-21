@@ -1,0 +1,353 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.plasma.themeexplorer\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-26 00:50+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: src/main.cpp:31
+#, kde-format
+msgid "Plasma Theme Explorer"
+msgstr "Plasma mavzular tadqiqotçisi"
+
+#: src/main.cpp:33
+#, kde-format
+msgid "Explore and edit your Plasma themes"
+msgstr "Plasma mavzularini körib çiqiş va tahrirlaş"
+
+#: src/main.cpp:40
+#, kde-format
+msgid "The theme to open"
+msgstr "Oçiladigan mavzu"
+
+#: src/qml/ColorEditorDialog.qml:42
+#, kde-format
+msgid "Edit Colors"
+msgstr "Ranglarni tahrirlaş"
+
+#: src/qml/ColorEditorDialog.qml:74
+#, kde-format
+msgid "Select Color"
+msgstr "Rangni tanlaş"
+
+#: src/qml/ColorEditorDialog.qml:104
+#, kde-format
+msgid "Normal text"
+msgstr "Oddiy matn"
+
+#: src/qml/ColorEditorDialog.qml:110
+#, kde-format
+msgid "Link"
+msgstr "Havola"
+
+#: src/qml/ColorEditorDialog.qml:114
+#, kde-format
+msgid "Visited Link"
+msgstr "Kirilgan havola"
+
+#: src/qml/ColorEditorDialog.qml:137
+#, kde-format
+msgid "Complementary colors area:"
+msgstr "Qöşimça ranglar maydoni:"
+
+#: src/qml/ColorEditorDialog.qml:152
+#, kde-format
+msgid "Label"
+msgstr "Yorliq"
+
+#: src/qml/ColorEditorDialog.qml:174
+#, kde-format
+msgid "Text color:"
+msgstr "Matn rangi:"
+
+#: src/qml/ColorEditorDialog.qml:181
+#, kde-format
+msgid "Background color:"
+msgstr "Orqa fon rangi:"
+
+#: src/qml/ColorEditorDialog.qml:188
+#, kde-format
+msgid "Highlight color:"
+msgstr "Ajratib körsatiş rangi:"
+
+#: src/qml/ColorEditorDialog.qml:195
+#, kde-format
+msgid "Link color:"
+msgstr "Havola rangi:"
+
+#: src/qml/ColorEditorDialog.qml:202
+#, kde-format
+msgid "Visited link color:"
+msgstr "Kirilgan havola rangi:"
+
+#: src/qml/ColorEditorDialog.qml:210
+#, kde-format
+msgid "Button text color:"
+msgstr "Tugma matn rangi:"
+
+#: src/qml/ColorEditorDialog.qml:217
+#, kde-format
+msgid "Button background color:"
+msgstr "Tugma fon rangi:"
+
+#: src/qml/ColorEditorDialog.qml:224
+#, kde-format
+msgid "Button mouse over color:"
+msgstr "Tugma ustiga borgandagi rang:"
+
+#: src/qml/ColorEditorDialog.qml:231
+#, kde-format
+msgid "Button focus color:"
+msgstr "Tugma fokus rangi:"
+
+#: src/qml/ColorEditorDialog.qml:239
+#, kde-format
+msgid "Text view text color:"
+msgstr "Matn maydoni matn rangi:"
+
+#: src/qml/ColorEditorDialog.qml:246
+#, kde-format
+msgid "Text view background color:"
+msgstr "Matn maydoni orqa fon rangi:"
+
+#: src/qml/ColorEditorDialog.qml:253
+#, kde-format
+msgid "Text view mouse over color:"
+msgstr "Matn maydoni ustiga siçqonça borgandagi rang:"
+
+#: src/qml/ColorEditorDialog.qml:260
+#, kde-format
+msgid "Text view focus color:"
+msgstr "Matn maydoni fokus rangi:"
+
+#: src/qml/ColorEditorDialog.qml:268
+#, kde-format
+msgid "Complementary text color:"
+msgstr "Qöşimça matn rangi:"
+
+#: src/qml/ColorEditorDialog.qml:275
+#, kde-format
+msgid "Complementary background color:"
+msgstr "Qöşimça fon rangi:"
+
+#: src/qml/ColorEditorDialog.qml:282
+#, kde-format
+msgid "Complementary mouse over color:"
+msgstr "Qöşimça siçqonça ustiga borgandagi rang:"
+
+#: src/qml/ColorEditorDialog.qml:289
+#, kde-format
+msgid "Complementary focus color:"
+msgstr "Qöşimça fokus rangi:"
+
+#: src/qml/ColorEditorDialog.qml:301
+#, kde-format
+msgid "Ok"
+msgstr "OK"
+
+#: src/qml/ColorEditorDialog.qml:306
+#, kde-format
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: src/qml/delegates/actionbutton.qml:38 src/qml/delegates/actionbutton.qml:42
+#: src/qml/delegates/checkmarks.qml:34 src/qml/delegates/checkmarks.qml:38
+#: src/qml/delegates/checkmarks.qml:42 src/qml/delegates/checkmarks.qml:46
+#, kde-format
+msgid "Option"
+msgstr "Parametr"
+
+#: src/qml/delegates/button.qml:34
+#, kde-format
+msgid "ToolButton"
+msgstr "Asbob tugmasi (ToolButton)"
+
+#: src/qml/delegates/button.qml:38 src/qml/fakecontrols/Button.qml:28
+#, kde-format
+msgid "Button"
+msgstr "Tugma"
+
+#: src/qml/delegates/tabbar.qml:32
+#, kde-format
+msgid "Tab1"
+msgstr "Varaq1"
+
+#: src/qml/delegates/tabbar.qml:35
+#, kde-format
+msgid "Tab2"
+msgstr "Varaq2"
+
+#: src/qml/delegates/tabbar.qml:38
+#, kde-format
+msgid "Tab3"
+msgstr "Varaq3"
+
+#: src/qml/delegates/textfield.qml:31
+#, kde-format
+msgid "Text"
+msgstr "Matn"
+
+#: src/qml/fakecontrols/CheckBox.qml:69
+#, kde-format
+msgid "Checkbox"
+msgstr "Belgilaş katagi"
+
+#: src/qml/fakecontrols/LineEdit.qml:35
+#, kde-format
+msgid "Text input…"
+msgstr "Matn kiritiş…"
+
+#: src/qml/Main.qml:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Plasma Theme Explorer"
+msgstr "Plasma mavzular tadqiqotçisi"
+
+#: src/qml/Main.qml:37
+#, kde-format
+msgid "New Theme…"
+msgstr "Yangi mavzu…"
+
+#: src/qml/Main.qml:53
+#, kde-format
+msgid "Theme:"
+msgstr "Mavzu:"
+
+#: src/qml/Main.qml:64
+#, kde-format
+msgid "Open Folder"
+msgstr "Jildni oçiş"
+
+#: src/qml/Main.qml:69
+#, kde-format
+msgid "Edit Metadata…"
+msgstr "Meta-maʼlumotlarni tahrirlaş…"
+
+#: src/qml/Main.qml:86
+#, kde-format
+msgid "Edit Colors…"
+msgstr "Ranglarni tahrirlaş…"
+
+#: src/qml/Main.qml:99
+#, kde-format
+msgid "Help"
+msgstr "Yordam"
+
+#: src/qml/Main.qml:104
+#, kde-format
+msgid "Search…"
+msgstr "Qidiriş…"
+
+#: src/qml/Main.qml:219
+#, kde-format
+msgid "Image path: %1"
+msgstr "Rasm yöli: %1"
+
+#: src/qml/Main.qml:224
+#, kde-format
+msgid "Description: %1"
+msgstr "Taʼrifi: %1"
+
+#: src/qml/Main.qml:229
+#, kde-format
+msgid "Missing from this theme"
+msgstr "Uşbu mavzuda mavjud emas"
+
+#: src/qml/Main.qml:229
+#, kde-format
+msgid "Present in this theme"
+msgstr "Uşbu mavzuda mavjud"
+
+#: src/qml/Main.qml:234
+#, kde-format
+msgid "Show Margins"
+msgstr "Hoşiyalarni körsatiş"
+
+#: src/qml/Main.qml:237
+#, kde-format
+msgid "Create with Editor…"
+msgstr "Muharrir bilan yaratiş…"
+
+#: src/qml/Main.qml:237
+#, kde-format
+msgid "Open In Editor…"
+msgstr "Muharrirda oçiş…"
+
+#: src/qml/MetadataEditor.qml:35
+#, kde-format
+msgctxt "@title:dialog"
+msgid "New Theme"
+msgstr "Yangi mavzu"
+
+#: src/qml/MetadataEditor.qml:35
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Edit Theme"
+msgstr "Mavzuni tahrirlaş"
+
+#: src/qml/MetadataEditor.qml:55
+#, kde-format
+msgctxt "@info"
+msgid "Warning: don't change author or license for themes you don't own"
+msgstr ""
+"Ogohlantiriş: özingizga tegişli bölmagan mavzular uçun muallif yoki "
+"litsenziyani özgartirmang"
+
+#: src/qml/MetadataEditor.qml:66
+#, kde-format
+msgctxt "@label"
+msgid "Theme Name:"
+msgstr "Mavzu nomi:"
+
+#: src/qml/MetadataEditor.qml:82
+#, kde-format
+msgctxt "@info"
+msgid "This theme name already exists"
+msgstr "Uşbu mavzu nomi allaqaçon mavjud"
+
+#: src/qml/MetadataEditor.qml:91
+#, kde-format
+msgctxt "@label"
+msgid "Author:"
+msgstr "Muallif:"
+
+#: src/qml/MetadataEditor.qml:99
+#, kde-format
+msgctxt "@label"
+msgid "Email:"
+msgstr "Email:"
+
+#: src/qml/MetadataEditor.qml:107
+#, kde-format
+msgctxt "@label"
+msgid "License:"
+msgstr "Litsenziya:"
+
+#: src/qml/MetadataEditor.qml:118
+#, kde-format
+msgctxt "@label"
+msgid "Website:"
+msgstr "Veb-sayt:"

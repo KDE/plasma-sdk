@@ -1,0 +1,413 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_shell_org.kde.plasmoidviewershell\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: contents/applet/AppletError.qml:164
+msgid "Copy to Clipboard"
+msgstr "Almaşiş buferiga nusxalaş"
+
+#: contents/applet/AppletError.qml:187
+msgid "View Error Details…"
+msgstr "Xato tafsilotlarini köriş…"
+
+#: contents/applet/CompactApplet.qml:76
+msgid "Open %1"
+msgstr "%1 ni oçiş"
+
+#: contents/configuration/AboutPlugin.qml:21
+#: contents/configuration/AppletConfiguration.qml:304
+msgid "About"
+msgstr "Haqida"
+
+#: contents/configuration/AboutPlugin.qml:50
+msgid "Send an email to %1"
+msgstr "%1 ga elektron xat yuboriş"
+
+#: contents/configuration/AboutPlugin.qml:64
+msgctxt "@info:tooltip %1 url"
+msgid "Open website %1"
+msgstr "%1 veb-saytini oçiş"
+
+#: contents/configuration/AboutPlugin.qml:137
+msgid "Copyright"
+msgstr "Mualliflik huquqi"
+
+#: contents/configuration/AboutPlugin.qml:158
+msgid "License:"
+msgstr "Litsenziya:"
+
+#: contents/configuration/AboutPlugin.qml:163
+msgctxt "@info:whatsthis"
+msgid "View license text"
+msgstr "Litsenziya matnini köriş"
+
+#: contents/configuration/AboutPlugin.qml:177
+msgid "Authors"
+msgstr "Mualliflar"
+
+#: contents/configuration/AboutPlugin.qml:189
+msgid "Credits"
+msgstr "Minnatdorçilik"
+
+#: contents/configuration/AboutPlugin.qml:202
+msgid "Translators"
+msgstr "Tarjimonlar"
+
+#: contents/configuration/AboutPlugin.qml:220
+msgid "Report a Bug…"
+msgstr "Xato haqida xabar beriş…"
+
+#: contents/configuration/AppletConfiguration.qml:75
+msgid "Keyboard Shortcuts"
+msgstr "Klaviatura tezkor tugmalari"
+
+#: contents/configuration/AppletConfiguration.qml:352
+msgid "Apply Settings"
+msgstr "Sozlamalarni qöllaş"
+
+#: contents/configuration/AppletConfiguration.qml:353
+msgid ""
+"The current page has unsaved changes. Apply the changes or discard them?"
+msgstr ""
+"Joriy sahifada saqlanmagan özgarişlar mavjud. Özgarişlar qöllansinmi yoki "
+"bekor qilinsinmi?"
+
+#: contents/configuration/AppletConfiguration.qml:384
+msgid "OK"
+msgstr "OK"
+
+#: contents/configuration/AppletConfiguration.qml:392
+msgid "Apply"
+msgstr "Qöllaş"
+
+#: contents/configuration/AppletConfiguration.qml:398
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: contents/configuration/ConfigCategoryDelegate.qml:27
+msgid "Open configuration page"
+msgstr "Sozlaş sahifasini oçiş"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:21
+msgid "Left-Button"
+msgstr "Çap tugma"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:22
+msgid "Right-Button"
+msgstr "Öng tugma"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:23
+msgid "Middle-Button"
+msgstr "Örta tugma"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:24
+msgid "Back-Button"
+msgstr "Orqaga tugmasi"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:25
+msgid "Forward-Button"
+msgstr "Oldinga tugmasi"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:27
+msgid "Vertical-Scroll"
+msgstr "Vertikal aylantiriş"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:28
+msgid "Horizontal-Scroll"
+msgstr "Gorizontal aylantiriş"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:30
+msgid "Shift"
+msgstr "Shift"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:31
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:32
+msgid "Alt"
+msgstr "Alt"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:33
+msgid "Meta"
+msgstr "Meta"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:95
+msgctxt "Concatenation sign for shortcuts, e.g. Ctrl+Shift"
+msgid "+"
+msgstr "+"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:167
+msgctxt "@title"
+msgid "About"
+msgstr "Haqida"
+
+#: contents/configuration/ConfigurationContainmentActions.qml:182
+#: contents/configuration/MouseEventInputButton.qml:14
+msgid "Add Action"
+msgstr "Amal qöşiş"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:69
+msgid "Layout changes have been restricted by the system administrator"
+msgstr "Tartibni özgartiriş tizim maʼmuri tomonidan çeklangan"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:84
+msgid "Layout:"
+msgstr "Joylaşuv:"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:98
+msgid "Wallpaper type:"
+msgstr "Fon rasmi turi:"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:119
+msgid "Get New Plugins…"
+msgstr "Yangi plaginlarni oliş…"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:189
+msgid "Layout changes must be applied before other changes can be made"
+msgstr ""
+"Boşqa özgarişlar kiritilişidan oldin tartib özgarişlari qöllanişi kerak"
+
+#: contents/configuration/ConfigurationContainmentAppearance.qml:193
+msgid "Apply Now"
+msgstr "Hozir qöllaş"
+
+#: contents/configuration/ConfigurationShortcuts.qml:18
+msgid "Shortcuts"
+msgstr "Tugmalar birikmalari"
+
+#: contents/configuration/ConfigurationShortcuts.qml:30
+msgid "This shortcut will activate the applet as though it had been clicked."
+msgstr "Bu yorliq apletni bosilgandek faollaştiradi."
+
+#: contents/configuration/ContainmentConfiguration.qml:27
+msgid "Wallpaper"
+msgstr "Fon rasmi"
+
+#: contents/configuration/ContainmentConfiguration.qml:32
+msgid "Mouse Actions"
+msgstr "Siçqonça amallari"
+
+#: contents/configuration/MouseEventInputButton.qml:21
+msgid "Input Here"
+msgstr "Bu yerga kiriting"
+
+#: contents/configuration/PanelConfiguration.qml:97
+msgid "Panel Settings"
+msgstr "Panel sozlamalari"
+
+#: contents/configuration/PanelConfiguration.qml:104
+msgid "Add Spacer"
+msgstr "Böş joy (ajratuvçi) qöşiş"
+
+#: contents/configuration/PanelConfiguration.qml:107
+msgid "Add spacer widget to the panel"
+msgstr "Panelga ajratuvçi vidjetini qöşiş"
+
+#: contents/configuration/PanelConfiguration.qml:114
+msgid "Add Widgets…"
+msgstr "Vidjetlarni qöşiş…"
+
+#: contents/configuration/PanelConfiguration.qml:117
+msgid "Open the widget selector to drag and drop widgets to the panel"
+msgstr "Vidjetlarni panelga sudrab olib ötiş uçun vidjet tanlagiçni oçing"
+
+#: contents/configuration/PanelConfiguration.qml:146
+msgid "Position"
+msgstr "Örni"
+
+#: contents/configuration/PanelConfiguration.qml:151
+#: contents/configuration/PanelConfiguration.qml:266
+msgid "Top"
+msgstr "Yuqori"
+
+#: contents/configuration/PanelConfiguration.qml:152
+#: contents/configuration/PanelConfiguration.qml:268
+msgid "Right"
+msgstr "Öngga"
+
+#: contents/configuration/PanelConfiguration.qml:153
+#: contents/configuration/PanelConfiguration.qml:266
+msgid "Left"
+msgstr "Çapga"
+
+#: contents/configuration/PanelConfiguration.qml:154
+#: contents/configuration/PanelConfiguration.qml:268
+msgid "Bottom"
+msgstr "Pastki"
+
+#: contents/configuration/PanelConfiguration.qml:174
+msgid "Set Position…"
+msgstr "Örnini belgilaş…"
+
+#: contents/configuration/PanelConfiguration.qml:201
+msgid "Alignment"
+msgstr "Tekislaş"
+
+#: contents/configuration/PanelConfiguration.qml:267
+msgid "Center"
+msgstr "Markazda"
+
+#: contents/configuration/PanelConfiguration.qml:290
+msgid "Height"
+msgstr "Balandlik"
+
+#: contents/configuration/PanelConfiguration.qml:291
+msgid "Width"
+msgstr "Kenglik"
+
+#: contents/configuration/PanelConfiguration.qml:310
+msgid "Fill height"
+msgstr "Balandlikni töldiriş"
+
+#: contents/configuration/PanelConfiguration.qml:310
+msgid "Fill width"
+msgstr "Kenglikni töldiriş"
+
+#: contents/configuration/PanelConfiguration.qml:311
+msgid "Fit content"
+msgstr "Tarkibga moslaş"
+
+#: contents/configuration/PanelConfiguration.qml:312
+msgid "Custom"
+msgstr "Maxsus"
+
+#: contents/configuration/PanelConfiguration.qml:338
+msgid "Visibility"
+msgstr "Körinuvçanlik"
+
+#: contents/configuration/PanelConfiguration.qml:351
+msgid "Always visible"
+msgstr "Har doim körinadigan"
+
+#: contents/configuration/PanelConfiguration.qml:352
+msgid "Auto hide"
+msgstr "Avtomatik yaşiriş"
+
+#: contents/configuration/PanelConfiguration.qml:353
+msgid "Dodge windows"
+msgstr "Oynalardan qoçiş"
+
+#: contents/configuration/PanelConfiguration.qml:354
+msgid "Windows Go Below"
+msgstr "Oynalar pastga ötadi"
+
+#: contents/configuration/PanelConfiguration.qml:397
+msgid "Opacity"
+msgstr "Şaffoflik"
+
+#: contents/configuration/PanelConfiguration.qml:411
+msgid "Adaptive"
+msgstr "Moslaşuvçan"
+
+#: contents/configuration/PanelConfiguration.qml:412
+msgid "Opaque"
+msgstr "Şaffof emas"
+
+#: contents/configuration/PanelConfiguration.qml:413
+msgid "Translucent"
+msgstr "Yarim şaffof"
+
+#: contents/configuration/PanelConfiguration.qml:437
+msgid "Style"
+msgstr "Uslub"
+
+#: contents/configuration/PanelConfiguration.qml:449
+#: contents/views/SdkButtons.qml:90
+msgid "Floating"
+msgstr "Suzuvçi"
+
+#: contents/configuration/PanelConfiguration.qml:520
+msgid "Panel Width:"
+msgstr "Panel kengligi:"
+
+#: contents/configuration/PanelConfiguration.qml:520
+msgid "Height:"
+msgstr "Balandligi:"
+
+#: contents/configuration/PanelConfiguration.qml:555
+msgid "Focus shortcut:"
+msgstr "Fokus tezkor tugmasi:"
+
+#: contents/configuration/PanelConfiguration.qml:566
+msgid "Press this keyboard shortcut to move focus to the Panel"
+msgstr "Fokusni panelga köçiriş uçun uşbu klaviatura tezkor tugmasini bosing"
+
+#: contents/configuration/PanelConfiguration.qml:582
+msgctxt "@action:button Delete the panel"
+msgid "Delete Panel"
+msgstr "Panelni öçiriş"
+
+#: contents/configuration/PanelConfiguration.qml:585
+msgid "Remove this panel; this action is undo-able"
+msgstr "Uşbu panelni olib taşlaş; bu amalni bekor qiliş mumkin"
+
+#: contents/views/SdkButtons.qml:45
+msgid "FormFactors"
+msgstr "Şakl omillari (FormFactors)"
+
+#: contents/views/SdkButtons.qml:53
+msgid "Planar"
+msgstr "Tekis (Planar)"
+
+#: contents/views/SdkButtons.qml:57
+msgid "Vertical"
+msgstr "Vertikal"
+
+#: contents/views/SdkButtons.qml:61
+msgid "Horizontal"
+msgstr "Gorizontal"
+
+#: contents/views/SdkButtons.qml:65
+msgid "Mediacenter"
+msgstr "Mediamarkaz"
+
+#: contents/views/SdkButtons.qml:69
+msgid "Application"
+msgstr "Ilova"
+
+#: contents/views/SdkButtons.qml:76
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: contents/views/SdkButtons.qml:94
+msgid "Desktop"
+msgstr "Iş stoli"
+
+#: contents/views/SdkButtons.qml:98
+msgid "Fullscreen"
+msgstr "Töliq ekran"
+
+#: contents/views/SdkButtons.qml:102
+msgid "Top Edge"
+msgstr "Yuqori qirra"
+
+#: contents/views/SdkButtons.qml:106
+msgid "Bottom Edge"
+msgstr "Pastki qirra"
+
+#: contents/views/SdkButtons.qml:110
+msgid "Left Edge"
+msgstr "Çap qirra"
+
+#: contents/views/SdkButtons.qml:114
+msgid "Right Edge"
+msgstr "Öng qirra"
+
+#: contents/views/SdkButtons.qml:126
+msgid "Configure Containment"
+msgstr "Konteynerni sozlaş"
