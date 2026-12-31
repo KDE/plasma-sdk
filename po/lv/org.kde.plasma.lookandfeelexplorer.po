@@ -1,0 +1,208 @@
+# Latvian translation for plasma-sdk.
+# This file is distributed under the same license as the plasma-sdk package.
+# Rihards Priedītis <rprieditis@gmail.com>, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-sdk\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-12-29 13:04+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
+"Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
+"Language: lv\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : "
+"2);\n"
+"X-Generator: Poedit 3.10\n"
+
+#: lnflogic.cpp:105
+#, kde-format
+msgid "Cannot retrieve the current Plasma layout."
+msgstr "Nevar iegūt pašreizējo Plasma izkārtojumu."
+
+#: lnflogic.cpp:113
+#, kde-format
+msgid "Impossible to create the layouts directory in the look and feel package"
+msgstr "Izskata un uzvedības pakotnē nav iespējams izveidot izkārtojumu mapi"
+
+#: lnflogic.cpp:124
+#, kde-format
+msgid "Impossible to write to org.kde.plasma.desktop-layout.js"
+msgstr "Nav iespējams rakstīt datnē org.kde.plasma.desktop-layout.js"
+
+#: lnflogic.cpp:127
+#, kde-format
+msgid "Plasma Layout successfully duplicated"
+msgstr "Plasma izkārtojums veiksmīgi dublēts"
+
+#: lnflogic.cpp:184
+#, kde-format
+msgid "Defaults config file saved from your current setup"
+msgstr ""
+"Noklusējumu konfigurācijas datne saglabāta no jūsu pašreizējās iestatīšanas"
+
+#: lnflogic.cpp:512
+#, kde-format
+msgid "Open Image"
+msgstr "Atvērt attēlu"
+
+#: lnflogic.cpp:514
+#, kde-format
+msgid "Image Files (*.png *.jpg *.bmp)"
+msgstr "Attēlu datnes (*.png *.jpg *.bmp)"
+
+#: main.cpp:29
+#, kde-format
+msgctxt "@info:credit"
+msgid "Plasma Global Theme Explorer"
+msgstr "Plasma globālo motīvu pārlūks"
+
+#: main.cpp:31
+#, kde-format
+msgctxt "@info:credit"
+msgid "Explore and edit your Plasma Global Themes"
+msgstr "Pārlūkojiet un rediģējiet savus Plasma globālos motīvus"
+
+#: main.cpp:33
+#, kde-format
+msgid "© KDE Community"
+msgstr "© KDE kopiena"
+
+#: main.cpp:34
+#, kde-format
+msgctxt "@info:credit"
+msgid "Marco Martin"
+msgstr "Marco Martin"
+
+#: main.cpp:34 main.cpp:36
+#, kde-format
+msgctxt "@info:credit"
+msgid "Developer"
+msgstr "Izstrādātājs"
+
+#: main.cpp:35
+#, kde-format
+msgctxt "@info:credit"
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: main.cpp:40
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Rihards Priedītis"
+
+#: main.cpp:40
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "rprieditis@gmail.com"
+
+#: main.cpp:47
+#, kde-format
+msgid "Look And Feel to open"
+msgstr "Atveramais izskats un uzvedība"
+
+#: qml/Main.qml:71
+#, kde-format
+msgctxt "@action:click"
+msgid "About"
+msgstr "Par"
+
+#: qml/Main.qml:82
+#, kde-format
+msgid "New Theme…"
+msgstr "Jauns motīvs…"
+
+#: qml/Main.qml:101
+#, kde-format
+msgid "Open Theme Folder"
+msgstr "Atvērt motīva mapi"
+
+#: qml/Main.qml:140
+#, kde-format
+msgid "Click to open an image"
+msgstr "Noklikšķiniet, lai atvērtu attēlu"
+
+#: qml/Main.qml:171
+#, kde-format
+msgid "Plugin name: %1"
+msgstr "Spraudņa nosaukums: %1"
+
+#: qml/Main.qml:174
+#, kde-format
+msgid "Name:"
+msgstr "Nosaukums:"
+
+#: qml/Main.qml:178 qml/MetadataEditor.qml:69
+#, kde-format
+msgid "Comment:"
+msgstr "Komentārs:"
+
+#: qml/Main.qml:182 qml/MetadataEditor.qml:73
+#, kde-format
+msgid "Author:"
+msgstr "Autors:"
+
+#: qml/Main.qml:186 qml/MetadataEditor.qml:77
+#, kde-format
+msgid "Email:"
+msgstr "E-pasts:"
+
+#: qml/Main.qml:190 qml/MetadataEditor.qml:81
+#, kde-format
+msgid "Website:"
+msgstr "Tīmekļa vietne:"
+
+#: qml/Main.qml:194 qml/MetadataEditor.qml:86
+#, kde-format
+msgid "License:"
+msgstr "Licence:"
+
+#: qml/Main.qml:198
+#, kde-format
+msgid "Layout from current Plasma setup"
+msgstr "Izkārtojums no pašreizējās Plasma iestatīšanas"
+
+#: qml/Main.qml:203
+#, kde-format
+msgid "Defaults from current setup"
+msgstr "Noklusējumi no pašreizējās iestatīšanas"
+
+#: qml/Main.qml:229
+#, kde-format
+msgid "Save"
+msgstr "Saglabāt"
+
+#: qml/MetadataEditor.qml:27
+#, kde-format
+msgid "New Theme"
+msgstr "Jauns motīvs"
+
+#: qml/MetadataEditor.qml:50
+#, kde-format
+msgid "Theme Plugin Name:"
+msgstr "Motīva spraudņa nosaukums:"
+
+#: qml/MetadataEditor.qml:55
+#, kde-format
+msgid "This theme plugin name already exists"
+msgstr "Šāds motīva spraudņa nosaukums jau pastāv"
+
+#: qml/MetadataEditor.qml:65
+#, kde-format
+msgid "Theme Name:"
+msgstr "Motīva nosaukums:"
+
+#: qml/MetadataEditor.qml:98
+#, kde-format
+msgid "OK "
+msgstr "Labi "
+
+#: qml/MetadataEditor.qml:104
+#, kde-format
+msgid "Cancel"
+msgstr "Atcelt"
