@@ -32,6 +32,7 @@
   <name xml:lang="ka">Plasma-ის ძრავის დათვალიერება</name>
   <name xml:lang="ko">Plasma 엔진 탐색기</name>
   <name xml:lang="lt">Plasma modulių tyrinėtojas</name>
+  <name xml:lang="lv">Plasma dzinēju pārlūks</name>
   <name xml:lang="nl">Plasma-engine-verkenner</name>
   <name xml:lang="nn">Utforskar for Plasma-motorar</name>
   <name xml:lang="pl">Przeglądarka silnika Plazmy</name>
@@ -81,6 +82,7 @@
   <summary xml:lang="ka">Plasma-ის მონაცემების ძრავების მიერ გამოქვეყნებული მონაცემების დამთვალიერებელი</summary>
   <summary xml:lang="ko">Plasma 데이터 엔진에서 게시한 데이터에 대한 탐색기</summary>
   <summary xml:lang="lt">Tyrinėtojas, skirtas Plasma duomenų modulių paskelbtiems duomenims</summary>
+  <summary xml:lang="lv">Plasma datu dzinēju publicēto datu pārlūks</summary>
   <summary xml:lang="nl">Verkenner voor de gegevens gepubliceerd door Plasma Data Engines</summary>
   <summary xml:lang="nn">Utforsking av data publisert av Plasma-datamotorar</summary>
   <summary xml:lang="pl">Przeglądaj dane udostępniane przez silniki danych Plazmy</summary>
@@ -131,6 +133,7 @@
     <p xml:lang="ka">Plasma-ის ძრავების დამთვალიერებელი გრაფიკული პროგრამაა, რომელიც პროგრამისტებს Plasma-ის მონაცემების აპლეტის გარეშე დატესტვის საშუალებას აძლევს.</p>
     <p xml:lang="ko">Plasma 엔진 탐색기는 개발자가 Plasma 애플릿을 작성하지 않고 Plasma 데이터 엔진을 테스트할 수 있도록 하는 그래픽 도구입니다.</p>
     <p xml:lang="lt">Plasma modulio tyrinėtojas yra grafinis įrankis, leidžiantis kūrėjams išbandyti Plasma duomenų modulius nerašant Plasma įskiepio.</p>
+    <p xml:lang="lv">Plasma dzinēju pārlūks ir grafisks rīks, kas ļauj izstrādātājiem testēt Plasma datu dzinējus, nerakstot Plasma sīklietotni.</p>
     <p xml:lang="nl">Plasma-engine-verkenner is een grafisch hulpmiddel die ontwikkelaars in staat stelt om Plasma DataEngines te testen zonder een Plasma-applet te schrijven.</p>
     <p xml:lang="nn">Utforskaren for Plasma-motorar er eit grafisk verktøy som lèt utviklarar testa datamotorar for Plasma utan å skriva eit eige Plasma-element.</p>
     <p xml:lang="pl">Przeglądarka silnika Plazmy jest narzędziem graficznym umożliwiającym programistom wypróbowywanie silników danych Plazmy bez pisania apletów Plazmy.</p>

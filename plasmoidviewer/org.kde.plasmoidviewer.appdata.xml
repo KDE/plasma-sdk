@@ -33,6 +33,7 @@
   <name xml:lang="ka">პლაზმოიდის დათვალიერება</name>
   <name xml:lang="ko">Plasmoid 뷰어</name>
   <name xml:lang="lt">Plasma įskiepių žiūryklė</name>
+  <name xml:lang="lv">Plasmoīdu skatītājs</name>
   <name xml:lang="nl">Plasmoid-viewer</name>
   <name xml:lang="nn">Plasmoid-visar</name>
   <name xml:lang="pl">Przeglądarka plazmoidów</name>
@@ -81,6 +82,7 @@
   <summary xml:lang="ka">Plasma-ის აპლეტების დასატესტი ხელსაწყო</summary>
   <summary xml:lang="ko">Plasma 애플릿 테스트 도구</summary>
   <summary xml:lang="lt">Plasma programėlių testavimo įrankis</summary>
+  <summary xml:lang="lv">Plasma sīklietotņu testēšanas rīks</summary>
   <summary xml:lang="nb">Testverktøy for Plasma-elementer</summary>
   <summary xml:lang="nl">Testhulpmiddel voor Plasma-applets</summary>
   <summary xml:lang="nn">Testverktøy for Plasma-element</summary>
@@ -130,6 +132,7 @@
     <p xml:lang="ka">პლაზმოიდის დამთვალიერებელი გრაფიკული ხელსაწყოა, რომელიც პროგრამისტების Plasma-ის აპლეტების დატესტვის საშუალებას აძლევს.</p>
     <p xml:lang="ko">Plasmoid 뷰어는 개발자가 Plasma 애플릿을 테스트할 수 있는 그래픽 도구입니다.</p>
     <p xml:lang="lt">Plasma įskiepių žiūryklė yra grafinis įrankis, leidžiantis kūrėjams išbandyti Plasma įskiepius.</p>
+    <p xml:lang="lv">Plasmoīdu skatītājs ir grafisks rīks, kas ļauj izstrādātājiem testēt Plasma sīklietotnes.</p>
     <p xml:lang="nl">Plasmoid-viewer is een grafisch hulpmiddel die ontwikkelaars in staat stelt om Plasma applets te testen.</p>
     <p xml:lang="nn">Plasmoid-visar er eit grafisk verktøy utviklarar kan bruka til å testa Plasma-verktøy.</p>
     <p xml:lang="pl">Przeglądarka Plazmoidów jest graficznym narzędziem umożliwiającym programistom wypróbowywanie apletów Plazmy.</p>
